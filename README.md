@@ -2,7 +2,7 @@
  * @Description: 
  * @Author: 月间
  * @Date: 2025-08-04 00:19:13
- * @LastEditTime: 2025-08-05 00:13:19
+ * @LastEditTime: 2025-08-05 00:29:52
  * @LastEditors:  
 -->
 
@@ -42,9 +42,9 @@ Elements 是一个功能强大的开源 API 文档工具，支持 OpenAPI 规范
 
 ![交互式测试](docs/PixPin_2025-08-05_00-19-49.png)
 
-### 暗主题模式(docs/PixPin_2025-08-05_00-23-29.png)
+### 暗主题模式
 
-![暗主题模式]()
+![暗主题模式](docs/PixPin_2025-08-05_00-23-29.png)
 
 ## 快速开始
 
