@@ -10,7 +10,7 @@ LastEditors:
 # @File           : demo.py
 # @IDE            : PyCharm
 # @Desc           : 文件描述信息
-from fastapi import FastAPI, Request
+from fastapi import FastAPI, Request, UploadFile, File
 from pydantic import BaseModel, Field
 
 from fastapi_stoplight import get_stoplight_elements_html
@@ -80,11 +80,15 @@ def create_user(user: User):
 @app.delete("/delete/{pk}", summary="删除用户")
 def delete_user(pk: int):
     return {"id": pk}
+
+@app.post("/upload", summary="上传文件")
+async def upload_file(file: UploadFile = File(...)):
+    return {"filename": file.filename}
 @app.get("/stoplight", include_in_schema= False)
 def stoplight(request: Request):
     return get_stoplight_elements_html(openapi_url=request.app.openapi_url, title="用户服务API")
 
 if __name__ == '__main__':
     import uvicorn
-    uvicorn.run(app, host="0.0.0.0", port=8000)
+    uvicorn.run(app, host="0.0.0.0", port=8005)
 
