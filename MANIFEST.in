@@ -1,0 +1,22 @@
+# 包含额外的文件到分发包中
+include README.md
+include LICENSE
+include CHANGELOG.md
+include *.py
+
+# 包含文档和示例
+recursive-include docs *.png *.jpg *.jpeg *.gif *.svg
+include demo.py
+
+# 排除不需要的文件
+global-exclude *.pyc
+global-exclude *.pyo
+global-exclude *.pyd
+global-exclude __pycache__
+global-exclude *.so
+global-exclude .DS_Store
+global-exclude .git*
+global-exclude .idea*
+global-exclude *.egg-info
+global-exclude build
+global-exclude dist

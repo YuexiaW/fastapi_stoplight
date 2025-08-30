@@ -46,6 +46,28 @@ Elements 是一个功能强大的开源 API 文档工具，支持 OpenAPI 规范
 
 ![暗主题模式](docs/PixPin_2025-08-05_00-23-29.png)
 
+## 安装
+
+### 使用 pip 安装
+
+```bash
+pip install fastapi-stoplight
+```
+
+### 使用 uv 安装
+
+```bash
+uv add fastapi-stoplight
+```
+
+### 从源码安装
+
+```bash
+git clone https://github.com/yourusername/fastapi-stoplight.git
+cd fastapi-stoplight
+pip install -e .
+```
+
 ## 快速开始
 
 以下是一个简单的使用示例：
@@ -121,3 +143,42 @@ if __name__ == '__main__':
 ## 许可证
 
 本项目采用 MIT 许可证。详情请见 LICENSE 文件。
+
+## 贡献
+
+欢迎贡献代码！请先阅读贡献指南。
+
+1. Fork 项目
+2. 创建特性分支 (`git checkout -b feature/AmazingFeature`)
+3. 提交更改 (`git commit -m 'Add some AmazingFeature'`)
+4. 推送到分支 (`git push origin feature/AmazingFeature`)
+5. 打开 Pull Request
+
+## 开发
+
+### 开发环境设置
+
+```bash
+# 克隆项目
+git clone https://github.com/yourusername/fastapi-stoplight.git
+cd fastapi-stoplight
+
+# 安装开发依赖
+pip install -e ".[dev]"
+
+# 运行测试
+pytest
+
+# 运行示例
+python demo.py
+```
+
+### 构建和发布
+
+```bash
+# 构建包
+python -m build
+
+# 发布到 PyPI（需要配置认证）
+python -m twine upload dist/*
+```
