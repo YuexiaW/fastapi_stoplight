@@ -1,19 +1,10 @@
-<!--
- * @Description: 
- * @Author: 月间
- * @Date: 2025-08-04 00:19:13
- * @LastEditTime: 2025-08-05 00:29:52
- * @LastEditors:  
--->
-
-# FastAPI Stoplight Elements
+FastAPI Stoplight Elements
 
 一个将 FastAPI 与 Stoplight Elements 结合的库，用于快速生成美观、交互式的 API 文档。
 
 ## 项目简介
 
-该项目提供了一个简单的接口，可以轻松地将 Stoplight Elements 集成到 FastAPI 应用中，为你的 API 自动生成专业的文档界面。Stoplight
-Elements 是一个功能强大的开源 API 文档工具，支持 OpenAPI 规范，并提供交互式测试功能。
+该项目提供了一个简单的接口，可以轻松地将 Stoplight Elements 集成到 FastAPI 应用中，为你的 API 自动生成专业的文档界面。Stoplight Elements 是一个功能强大的开源 API 文档工具，支持 OpenAPI 规范，并提供交互式测试功能。
 
 ## 功能特点
 
