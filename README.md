@@ -8,6 +8,8 @@
 
 # FastAPI Stoplight Elements
 
+[English README](README_EN.md)
+
 一个将 FastAPI 与 Stoplight Elements 结合的库，用于快速生成美观、交互式的 API 文档。
 
 ## 项目简介
@@ -47,6 +49,39 @@ Elements 是一个功能强大的开源 API 文档工具，支持 OpenAPI 规范
 ![暗主题模式](docs/PixPin_2025-08-05_00-23-29.png)
 
 
+## 安装
+
+从 PyPI 安装：
+
+```bash
+pip install fastapi-stoplight
+```
+
+升级到最新版本：
+
+```bash
+pip install -U fastapi-stoplight
+```
+
+安装完成后，即可在 FastAPI 项目中导入 `get_stoplight_elements_html` 使用。
+
+### 使用 uv 安装（推荐）
+
+```bash
+# 在当前项目目录创建虚拟环境（可选）
+uv venv
+
+# 将依赖添加到项目（写入 pyproject.toml 并更新锁文件）
+uv add fastapi-stoplight
+```
+
+在 Windows 上，如果需要手动激活虚拟环境：
+
+```powershell
+# PowerShell
+.\.venv\Scripts\Activate.ps1
+```
+
 ## 快速开始
 
 以下是一个简单的使用示例：
@@ -74,9 +109,9 @@ def read_root(pk: str):
 @app.get("/list", summary="用户列表", response_model=list[User])
 def list_users():
     return [
-        {"id": 1, "name": "张三", "age": 18},
-        {"id": 2, "name": "李四", "age": 19},
-        {"id": 3, "name": "王五", "age": 20},
+        {"name": "张三", "age": 18},
+        {"name": "李四", "age": 19},
+        {"name": "王五", "age": 20},
     ]
 
 
